@@ -54,6 +54,7 @@ class BrowserManager:
             headless=settings.HEADLESS,
             args=launch_args,
             proxy=proxy_config,
+            channel="chrome",
         )
 
         self._context = await self._browser.new_context(
