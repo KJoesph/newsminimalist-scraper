@@ -1,0 +1,20 @@
+[project]
+name = "newsminimalist-scraper"
+version = "0.1.0"
+description = "Scraper for newsminimalist.com - AI-ranked news aggregator"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+    "beautifulsoup4>=4.12",
+    "lxml>=4.9",
+    "httpx>=0.25",
+    "pandas>=2.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "loguru>=0.7",
+    "rich>=13.0",
+    "apscheduler>=3.10",
+]
+
+[tool.setuptools.packages.find]
+include = ["scraper*", "config*", "scheduler*", "monitor*"]
